@@ -1,0 +1,47 @@
+
+@startuml
+title UniRide - System Context Diagram
+
+left to right direction
+
+actor "Student Commuters" as Students
+actor "Staff Commuters" as Staff
+actor "Transport In-charge" as Manager
+actor "Bus Drivers" as Drivers
+actor "University Administration" as Admin
+actor "University IT Department" as IT
+actor "Finance Department" as Finance
+actor "Parents" as Parents
+actor "University Security" as Security
+
+rectangle "UniRide System" as UniRide {
+}
+
+Students --> UniRide : Register / Book seat
+UniRide --> Students : Booking confirmation / Seat status
+
+Staff --> UniRide : Request seat
+UniRide --> Staff : Booking updates
+
+Manager --> UniRide : Manage routes / Seats
+UniRide --> Manager : Booking reports / Passenger data
+
+Drivers --> UniRide : Trip status / Passenger updates
+UniRide --> Drivers : Passenger lists / Trip details
+
+Admin --> UniRide : Policies / Approvals
+UniRide --> Admin : Transport reports
+
+IT --> UniRide : Technical support
+UniRide --> IT : System alerts
+
+Finance --> UniRide : Verify fee payments
+UniRide --> Finance : Fee records
+
+Parents --> UniRide : Safety inquiries
+UniRide --> Parents : Relevant transport updates
+
+Security --> UniRide : Verify boarding
+UniRide --> Security : Passenger lists
+
+@enduml

@@ -1,0 +1,99 @@
+
+[STAKEHOLDER]
+UID: STK-01
+TITLE: Student commuters
+CATEGORY: User
+INTEREST: High
+INFLUENCE: High
+CONCERNS: Getting a seat, knowing bus availability and avoiding delays
+STRATEGY: Manage closely: involve students in booking and transport feedback decisions
+
+[STAKEHOLDER]
+UID: STK-02
+TITLE: Staff commuters
+CATEGORY: User
+INTEREST: High
+INFLUENCE: Medium
+CONCERNS: Reaching the university on time and having reliable transportation
+STRATEGY: Keep informed: provide booking updates and consult staff about transport problems
+
+[STAKEHOLDER]
+UID: STK-03
+TITLE: Transport in-charge
+CATEGORY: Operator
+INTEREST: High
+INFLUENCE: High
+CONCERNS: Managing bus operations, seat allocation and transport complaints
+STRATEGY: Manage closely: involve the transport in-charge in system decisions and operational planning
+[STAKEHOLDER]
+UID: STK-04
+TITLE: Bus drivers
+CATEGORY: Operator
+INTEREST: High
+INFLUENCE: Medium
+CONCERNS: Receiving accurate passenger lists, following schedules and reporting trip issues
+STRATEGY: Keep informed: provide clear trip information and involve drivers in operational feedback
+[STAKEHOLDER]
+UID: STK-05
+TITLE: University administration
+CATEGORY: Sponsor
+INTEREST: High
+INFLUENCE: High
+CONCERNS: Improving transport services, reducing complaints and ensuring efficient use of university resources
+STRATEGY: Manage closely: involve administration in major decisions and project progress reviews
+[STAKEHOLDER]
+UID: STK-06
+TITLE: University IT department
+CATEGORY: Operator
+INTEREST: Medium
+INFLUENCE: High
+CONCERNS: System security, server availability, data protection and technical maintenance
+STRATEGY: Manage closely: involve IT staff in technical decisions and system maintenance planning
+[STAKEHOLDER]
+UID: STK-07
+TITLE: Parents of student commuters
+CATEGORY: Affected
+INTEREST: Medium
+INFLUENCE: Low
+CONCERNS: Knowing that students reach the university safely and having reliable transport arrangements
+STRATEGY: Keep informed: share relevant transport and safety information with parents
+[STAKEHOLDER]
+UID: STK-08
+TITLE: University finance department
+CATEGORY: Operator
+INTEREST: Medium
+INFLUENCE: High
+CONCERNS: Accurate transport fee records, payment verification and financial transparency
+STRATEGY: Manage closely: involve finance staff in fee management and financial reporting decisions
+[STAKEHOLDER]
+UID: STK-09
+TITLE: Local traffic authority
+CATEGORY: Regulator
+INTEREST: Low
+INFLUENCE: High
+CONCERNS: Compliance with traffic laws, vehicle safety regulations and transport permits
+STRATEGY: Keep satisfied: ensure the university transport system follows traffic and safety regulations
+[STAKEHOLDER]
+UID: STK-10
+TITLE: Bus maintenance workshop
+CATEGORY: Supplier
+INTEREST: Low
+INFLUENCE: Low
+CONCERNS: Receiving maintenance requests and keeping university buses in good working condition
+STRATEGY: Monitor: communicate when maintenance support is required
+[STAKEHOLDER]
+UID: STK-11
+TITLE: Students with mobility needs
+CATEGORY: User
+INTEREST: High
+INFLUENCE: Low
+CONCERNS: Access to suitable buses, safe boarding and availability of accessible seats
+STRATEGY: Keep informed: collect feedback and consider accessibility needs in transport planning
+[STAKEHOLDER]
+UID: STK-12
+TITLE: University security department
+CATEGORY: Operator
+INTEREST: Medium
+INFLUENCE: Medium
+CONCERNS: Verifying passenger lists, monitoring bus entry and ensuring campus transportation safety
+STRATEGY: Keep informed: coordinate passenger verification and communicate transport safety updates
