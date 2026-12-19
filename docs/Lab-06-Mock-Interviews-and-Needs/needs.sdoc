@@ -1,0 +1,31 @@
+# Lab 6: Stakeholder Conflict Register
+
+**Project:** UniRide — University Transport Management System
+
+## Conflict 1: Booking Approval vs Student Choice
+
+- **Need A:** NEED-02 — Transport in-charge needs to know which students have confirmed bookings.
+- **Need B:** Students may want to select and confirm their preferred seats independently.
+- **Conflict:** Management approval and student choice may create disagreement about who controls booking confirmation.
+- **Flagged needs:** NEED-02
+- **Status:** Candidate conflict — requires student stakeholder validation.
+
+## Conflict 2: Payment vs Last-Minute Booking
+
+- **Need A:** NEED-09 — Transport in-charge needs to check student payment status.
+- **Need B:** NEED-10 — Students need to communicate urgent or last-minute transport requests.
+- **Conflict:** Payment verification may delay urgent booking requests.
+- **Flagged needs:** NEED-09, NEED-10
+- **Status:** Candidate conflict — requires stakeholder validation.
+
+## Conflict 3: Student Privacy vs Parent Information
+
+- **Need A:** NEED-11 — Transport in-charge needs to know which students are assigned to each route.
+- **Need B:** NEED-13 — Parents need relevant transport information when authorized.
+- **Conflict:** Sharing student transport information with parents must respect student privacy and authorization.
+- **Flagged needs:** NEED-11, NEED-13
+- **Status:** Candidate conflict — requires parent and student stakeholder validation.
+
+## Conclusion
+
+Three possible stakeholder conflicts have been identified. These conflicts should be discussed with students, parents, and the transport in-charge before finalizing requirements.
